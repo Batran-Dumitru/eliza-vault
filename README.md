@@ -4,6 +4,15 @@ An [elizaOS](https://elizaos.ai) character that holds **no credentials of its ow
 
 ![demo](docs/demo.gif)
 
+## Why I built this
+
+_Build log #09._
+
+- **Goal:** An elizaOS character with no API keys in its config.
+- **Snag:** When I asked it to print a key it refused, and that looked like protection. It isn't: a refusal is the model's choice.
+- **Fix:** @1claw/plugin-elizaos reads keys from the vault just in time, the transcript shows [REDACTED], and an out-of-scope path is a 403 from 1Claw, whatever the model says.
+- **What I learned:** The control is the path scope on the agent's token, not the model's manners.
+
 ## How 1Claw is used
 
 | 1Claw feature | Where | Endpoint / tool |
