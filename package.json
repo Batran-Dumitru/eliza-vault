@@ -1,0 +1,26 @@
+{
+  "name": "eliza-vault",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An elizaOS character whose secrets come from a 1Claw vault just in time, with @1claw/plugin-elizaos",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "setup": "node --env-file-if-exists=.env --import tsx scripts/setup.ts",
+    "chat": "node --env-file-if-exists=.env --import tsx src/chat.ts",
+    "test": "node --import tsx --test test/unit.test.ts",
+    "smoke": "ONECLAW_SMOKE=1 node --env-file-if-exists=.env --import tsx --test test/smoke.test.ts"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@1claw/plugin-elizaos": "^0.2.4",
+    "@1claw/sdk": "^0.63.21",
+    "@elizaos/core": "1.7.2",
+    "@elizaos/plugin-bootstrap": "^1.7.2",
+    "@elizaos/plugin-google-genai": "1.1.0",
+    "@elizaos/plugin-sql": "1.7.2",
+    "tsx": "^4.23.16"
+  }
+}
